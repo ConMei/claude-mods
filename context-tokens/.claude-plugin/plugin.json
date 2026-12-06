@@ -1,6 +1,6 @@
 {
   "name": "context-tokens",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Pasek nad polem wpisywania: kontekst sesji oraz limity 5-godzinny i tygodniowy z czasem resetu.",
   "types": "./types/index.d.ts"
 }
