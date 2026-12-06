@@ -1,0 +1,7 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "ConMei" },
+  "plugins": [
+    { "name": "context-tokens", "source": "./context-tokens", "description": "Stały pasek nad polem wpisywania z liczbą tokenów kontekstu zużytych w sesji." }
+  ]
+}

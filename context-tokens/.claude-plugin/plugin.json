@@ -1,0 +1,6 @@
+{
+  "name": "context-tokens",
+  "version": "0.1.0",
+  "description": "Stały pasek nad polem wpisywania z liczbą tokenów kontekstu zużytych w sesji.",
+  "types": "./types/index.d.ts"
+}
